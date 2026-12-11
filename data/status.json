@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-10T18:58:36.492256+00:00",
+  "updated_at": "2026-12-11T09:39:38.555808+00:00",
   "summary": {
-    "total_videos_30d": 406,
-    "total_views_estimate": 92000,
-    "success_rate": 32.9,
+    "total_videos_30d": 398,
+    "total_views_estimate": 93200,
+    "success_rate": 35.7,
     "total_runs_sampled": 70,
     "failed_channels": [
       "Omni Mystery",
@@ -33,16 +33,25 @@
           "name": "Run Bot",
           "schedule": "every 4h",
           "latest": {
-            "id": 48452783200,
+            "id": 48623531146,
             "status": "completed",
             "conclusion": "success",
-            "created_at": "2026-12-10T01:58:54Z",
-            "updated_at": "2026-12-10T02:07:35Z",
-            "html_url": "https://github.com/RomanBazylev/Omni-Mystery-Machine/actions/runs/48452783200",
-            "run_number": 1358
+            "created_at": "2026-12-10T19:03:17Z",
+            "updated_at": "2026-12-10T19:09:37Z",
+            "html_url": "https://github.com/RomanBazylev/Omni-Mystery-Machine/actions/runs/48623531146",
+            "run_number": 1359
           },
           "failure_streak": 0,
           "recent_runs": [
+            {
+              "id": 48623531146,
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-10T19:03:17Z",
+              "updated_at": "2026-12-10T19:09:37Z",
+              "html_url": "https://github.com/RomanBazylev/Omni-Mystery-Machine/actions/runs/48623531146",
+              "run_number": 1359
+            },
             {
               "id": 48452783200,
               "status": "completed",
@@ -78,15 +87,6 @@
               "updated_at": "2026-12-08T09:12:38Z",
               "html_url": "https://github.com/RomanBazylev/Omni-Mystery-Machine/actions/runs/48025903873",
               "run_number": 1355
-            },
-            {
-              "id": 47920105011,
-              "status": "completed",
-              "conclusion": "failure",
-              "created_at": "2026-12-07T21:11:56Z",
-              "updated_at": "2026-12-07T21:14:09Z",
-              "html_url": "https://github.com/RomanBazylev/Omni-Mystery-Machine/actions/runs/47920105011",
-              "run_number": 1354
             }
           ]
         },
@@ -94,16 +94,25 @@
           "name": "Generate Long Video",
           "schedule": "daily 09:00",
           "latest": {
-            "id": 48434567436,
+            "id": 48697040342,
             "status": "completed",
             "conclusion": "failure",
-            "created_at": "2026-12-09T23:52:35Z",
-            "updated_at": "2026-12-09T23:54:14Z",
-            "html_url": "https://github.com/RomanBazylev/Omni-Mystery-Machine/actions/runs/48434567436",
-            "run_number": 273
+            "created_at": "2026-12-11T02:18:10Z",
+            "updated_at": "2026-12-11T02:19:31Z",
+            "html_url": "https://github.com/RomanBazylev/Omni-Mystery-Machine/actions/runs/48697040342",
+            "run_number": 274
           },
           "failure_streak": 5,
           "recent_runs": [
+            {
+              "id": 48697040342,
+              "status": "completed",
+              "conclusion": "failure",
+              "created_at": "2026-12-11T02:18:10Z",
+              "updated_at": "2026-12-11T02:19:31Z",
+              "html_url": "https://github.com/RomanBazylev/Omni-Mystery-Machine/actions/runs/48697040342",
+              "run_number": 274
+            },
             {
               "id": 48434567436,
               "status": "completed",
@@ -139,15 +148,6 @@
               "updated_at": "2026-12-06T17:39:38Z",
               "html_url": "https://github.com/RomanBazylev/Omni-Mystery-Machine/actions/runs/47680326238",
               "run_number": 270
-            },
-            {
-              "id": 47549557584,
-              "status": "completed",
-              "conclusion": "failure",
-              "created_at": "2026-12-05T17:44:10Z",
-              "updated_at": "2026-12-05T17:45:40Z",
-              "html_url": "https://github.com/RomanBazylev/Omni-Mystery-Machine/actions/runs/47549557584",
-              "run_number": 269
             }
           ]
         }
@@ -155,7 +155,7 @@
       "video_stats": {
         "total": 200,
         "last_30d": 57,
-        "avg_views": 369,
+        "avg_views": 374,
         "avg_likes": 9,
         "avg_comments": 0,
         "best_video": {
@@ -164,14 +164,14 @@
           "views": 1295
         },
         "last_upload": {
-          "title": "📡 The WOW Signal Still Can't Be Explained #Shorts",
-          "video_id": "p6hziLLK5jA",
-          "uploaded_at": "2026-12-10T02:07:31.165008+00:00"
+          "title": "🌊 36,000 Feet Deep — What Lives Down There? #Shorts",
+          "video_id": "2HtEght8X4M",
+          "uploaded_at": "2026-12-10T19:09:32.581811+00:00"
         },
         "last_short": {
-          "title": "📡 The WOW Signal Still Can't Be Explained #Shorts",
-          "video_id": "p6hziLLK5jA",
-          "uploaded_at": "2026-12-10T02:07:31.165008+00:00"
+          "title": "🌊 36,000 Feet Deep — What Lives Down There? #Shorts",
+          "video_id": "2HtEght8X4M",
+          "uploaded_at": "2026-12-10T19:09:32.581811+00:00"
         },
         "last_long": null
       }
@@ -188,16 +188,25 @@
           "name": "Generate Story Short",
           "schedule": "every 4h",
           "latest": {
-            "id": 48457148490,
+            "id": 48626259775,
             "status": "completed",
             "conclusion": "success",
-            "created_at": "2026-12-10T02:31:25Z",
-            "updated_at": "2026-12-10T02:38:36Z",
-            "html_url": "https://github.com/RomanBazylev/youtube-reddit-stories/actions/runs/48457148490",
-            "run_number": 1354
+            "created_at": "2026-12-10T19:16:59Z",
+            "updated_at": "2026-12-10T19:26:57Z",
+            "html_url": "https://github.com/RomanBazylev/youtube-reddit-stories/actions/runs/48626259775",
+            "run_number": 1355
           },
           "failure_streak": 0,
           "recent_runs": [
+            {
+              "id": 48626259775,
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-10T19:16:59Z",
+              "updated_at": "2026-12-10T19:26:57Z",
+              "html_url": "https://github.com/RomanBazylev/youtube-reddit-stories/actions/runs/48626259775",
+              "run_number": 1355
+            },
             {
               "id": 48457148490,
               "status": "completed",
@@ -233,15 +242,6 @@
               "updated_at": "2026-12-08T05:00:30Z",
               "html_url": "https://github.com/RomanBazylev/youtube-reddit-stories/actions/runs/47989554878",
               "run_number": 1351
-            },
-            {
-              "id": 47845734662,
-              "status": "completed",
-              "conclusion": "success",
-              "created_at": "2026-12-07T14:45:42Z",
-              "updated_at": "2026-12-07T15:00:21Z",
-              "html_url": "https://github.com/RomanBazylev/youtube-reddit-stories/actions/runs/47845734662",
-              "run_number": 1350
             }
           ]
         },
@@ -249,16 +249,25 @@
           "name": "Generate Story Long",
           "schedule": "daily 07:00",
           "latest": {
-            "id": 48413998472,
+            "id": 48674289663,
             "status": "completed",
             "conclusion": "failure",
-            "created_at": "2026-12-09T21:52:31Z",
-            "updated_at": "2026-12-09T22:12:22Z",
-            "html_url": "https://github.com/RomanBazylev/youtube-reddit-stories/actions/runs/48413998472",
-            "run_number": 272
+            "created_at": "2026-12-10T23:38:20Z",
+            "updated_at": "2026-12-10T23:45:55Z",
+            "html_url": "https://github.com/RomanBazylev/youtube-reddit-stories/actions/runs/48674289663",
+            "run_number": 273
           },
           "failure_streak": 5,
           "recent_runs": [
+            {
+              "id": 48674289663,
+              "status": "completed",
+              "conclusion": "failure",
+              "created_at": "2026-12-10T23:38:20Z",
+              "updated_at": "2026-12-10T23:45:55Z",
+              "html_url": "https://github.com/RomanBazylev/youtube-reddit-stories/actions/runs/48674289663",
+              "run_number": 273
+            },
             {
               "id": 48413998472,
               "status": "completed",
@@ -294,35 +303,26 @@
               "updated_at": "2026-12-06T16:07:58Z",
               "html_url": "https://github.com/RomanBazylev/youtube-reddit-stories/actions/runs/47670334266",
               "run_number": 269
-            },
-            {
-              "id": 47539277999,
-              "status": "completed",
-              "conclusion": "failure",
-              "created_at": "2026-12-05T15:58:39Z",
-              "updated_at": "2026-12-05T16:06:13Z",
-              "html_url": "https://github.com/RomanBazylev/youtube-reddit-stories/actions/runs/47539277999",
-              "run_number": 268
             }
           ]
         }
       },
       "video_stats": {
         "total": 200,
-        "last_30d": 44,
+        "last_30d": 43,
         "avg_views": 0,
         "avg_likes": 0,
         "avg_comments": 0,
         "best_video": null,
         "last_upload": {
-          "title": "The Hospital Said I Had 6 Months. They Were Wrong 🏥 #shorts",
-          "video_id": "LQbVjrViBgI",
-          "uploaded_at": "2026-12-10T02:38:31.196480+00:00"
+          "title": "My Landlord Tried to Evict Me for His Own Cat 🐱 #shorts",
+          "video_id": "X3zD2j2zYRQ",
+          "uploaded_at": "2026-12-10T19:26:51.036781+00:00"
         },
         "last_short": {
-          "title": "The Hospital Said I Had 6 Months. They Were Wrong 🏥 #shorts",
-          "video_id": "LQbVjrViBgI",
-          "uploaded_at": "2026-12-10T02:38:31.196480+00:00"
+          "title": "My Landlord Tried to Evict Me for His Own Cat 🐱 #shorts",
+          "video_id": "X3zD2j2zYRQ",
+          "uploaded_at": "2026-12-10T19:26:51.036781+00:00"
         },
         "last_long": null
       }
@@ -339,16 +339,25 @@
           "name": "Generate Poland Short",
           "schedule": "every 4h",
           "latest": {
-            "id": 48452448611,
+            "id": 48623132481,
             "status": "completed",
             "conclusion": "failure",
-            "created_at": "2026-12-10T01:56:18Z",
-            "updated_at": "2026-12-10T01:58:02Z",
-            "html_url": "https://github.com/RomanBazylev/youtube-poland-automation/actions/runs/48452448611",
-            "run_number": 1397
+            "created_at": "2026-12-10T19:01:15Z",
+            "updated_at": "2026-12-10T19:02:57Z",
+            "html_url": "https://github.com/RomanBazylev/youtube-poland-automation/actions/runs/48623132481",
+            "run_number": 1398
           },
           "failure_streak": 5,
           "recent_runs": [
+            {
+              "id": 48623132481,
+              "status": "completed",
+              "conclusion": "failure",
+              "created_at": "2026-12-10T19:01:15Z",
+              "updated_at": "2026-12-10T19:02:57Z",
+              "html_url": "https://github.com/RomanBazylev/youtube-poland-automation/actions/runs/48623132481",
+              "run_number": 1398
+            },
             {
               "id": 48452448611,
               "status": "completed",
@@ -384,15 +393,6 @@
               "updated_at": "2026-12-08T09:01:07Z",
               "html_url": "https://github.com/RomanBazylev/youtube-poland-automation/actions/runs/48024786008",
               "run_number": 1394
-            },
-            {
-              "id": 47919710936,
-              "status": "completed",
-              "conclusion": "failure",
-              "created_at": "2026-12-07T21:09:54Z",
-              "updated_at": "2026-12-07T21:12:39Z",
-              "html_url": "https://github.com/RomanBazylev/youtube-poland-automation/actions/runs/47919710936",
-              "run_number": 1393
             }
           ]
         },
@@ -400,16 +400,34 @@
           "name": "Generate Poland Long",
           "schedule": "2x daily",
           "latest": {
-            "id": 48484209983,
+            "id": 48740067816,
             "status": "completed",
             "conclusion": "failure",
-            "created_at": "2026-12-10T06:02:57Z",
-            "updated_at": "2026-12-10T06:04:24Z",
-            "html_url": "https://github.com/RomanBazylev/youtube-poland-automation/actions/runs/48484209983",
-            "run_number": 534
+            "created_at": "2026-12-11T07:53:34Z",
+            "updated_at": "2026-12-11T07:54:36Z",
+            "html_url": "https://github.com/RomanBazylev/youtube-poland-automation/actions/runs/48740067816",
+            "run_number": 536
           },
           "failure_streak": 5,
           "recent_runs": [
+            {
+              "id": 48740067816,
+              "status": "completed",
+              "conclusion": "failure",
+              "created_at": "2026-12-11T07:53:34Z",
+              "updated_at": "2026-12-11T07:54:36Z",
+              "html_url": "https://github.com/RomanBazylev/youtube-poland-automation/actions/runs/48740067816",
+              "run_number": 536
+            },
+            {
+              "id": 48674479782,
+              "status": "completed",
+              "conclusion": "failure",
+              "created_at": "2026-12-10T23:39:34Z",
+              "updated_at": "2026-12-10T23:40:46Z",
+              "html_url": "https://github.com/RomanBazylev/youtube-poland-automation/actions/runs/48674479782",
+              "run_number": 535
+            },
             {
               "id": 48484209983,
               "status": "completed",
@@ -436,31 +454,13 @@
               "updated_at": "2026-12-09T01:37:42Z",
               "html_url": "https://github.com/RomanBazylev/youtube-poland-automation/actions/runs/48206270264",
               "run_number": 532
-            },
-            {
-              "id": 48139163599,
-              "status": "completed",
-              "conclusion": "failure",
-              "created_at": "2026-12-08T19:11:47Z",
-              "updated_at": "2026-12-08T19:13:02Z",
-              "html_url": "https://github.com/RomanBazylev/youtube-poland-automation/actions/runs/48139163599",
-              "run_number": 531
-            },
-            {
-              "id": 47989025651,
-              "status": "completed",
-              "conclusion": "failure",
-              "created_at": "2026-12-08T04:45:48Z",
-              "updated_at": "2026-12-08T04:46:59Z",
-              "html_url": "https://github.com/RomanBazylev/youtube-poland-automation/actions/runs/47989025651",
-              "run_number": 530
             }
           ]
         }
       },
       "video_stats": {
         "total": 200,
-        "last_30d": 7,
+        "last_30d": 5,
         "avg_views": 0,
         "avg_likes": 0,
         "avg_comments": 0,
@@ -490,16 +490,25 @@
           "name": "Generate Salesforce Short",
           "schedule": "every 4h",
           "latest": {
-            "id": 48537464010,
+            "id": 48716049102,
             "status": "completed",
             "conclusion": "failure",
-            "created_at": "2026-12-10T11:38:43Z",
-            "updated_at": "2026-12-10T11:39:45Z",
-            "html_url": "https://github.com/RomanBazylev/youtube-salesforce-automation/actions/runs/48537464010",
-            "run_number": 1402
+            "created_at": "2026-12-11T04:49:05Z",
+            "updated_at": "2026-12-11T04:50:01Z",
+            "html_url": "https://github.com/RomanBazylev/youtube-salesforce-automation/actions/runs/48716049102",
+            "run_number": 1403
           },
           "failure_streak": 5,
           "recent_runs": [
+            {
+              "id": 48716049102,
+              "status": "completed",
+              "conclusion": "failure",
+              "created_at": "2026-12-11T04:49:05Z",
+              "updated_at": "2026-12-11T04:50:01Z",
+              "html_url": "https://github.com/RomanBazylev/youtube-salesforce-automation/actions/runs/48716049102",
+              "run_number": 1403
+            },
             {
               "id": 48537464010,
               "status": "completed",
@@ -535,15 +544,6 @@
               "updated_at": "2026-12-08T19:50:30Z",
               "html_url": "https://github.com/RomanBazylev/youtube-salesforce-automation/actions/runs/48146591857",
               "run_number": 1399
-            },
-            {
-              "id": 47988332955,
-              "status": "completed",
-              "conclusion": "failure",
-              "created_at": "2026-12-08T04:40:18Z",
-              "updated_at": "2026-12-08T04:41:23Z",
-              "html_url": "https://github.com/RomanBazylev/youtube-salesforce-automation/actions/runs/47988332955",
-              "run_number": 1398
             }
           ]
         },
@@ -551,16 +551,25 @@
           "name": "Generate Salesforce Long",
           "schedule": "daily 08:00",
           "latest": {
-            "id": 48427873370,
+            "id": 48688473407,
             "status": "completed",
             "conclusion": "failure",
-            "created_at": "2026-12-09T23:10:44Z",
-            "updated_at": "2026-12-09T23:12:18Z",
-            "html_url": "https://github.com/RomanBazylev/youtube-salesforce-automation/actions/runs/48427873370",
-            "run_number": 235
+            "created_at": "2026-12-11T01:14:23Z",
+            "updated_at": "2026-12-11T01:15:57Z",
+            "html_url": "https://github.com/RomanBazylev/youtube-salesforce-automation/actions/runs/48688473407",
+            "run_number": 236
           },
           "failure_streak": 5,
           "recent_runs": [
+            {
+              "id": 48688473407,
+              "status": "completed",
+              "conclusion": "failure",
+              "created_at": "2026-12-11T01:14:23Z",
+              "updated_at": "2026-12-11T01:15:57Z",
+              "html_url": "https://github.com/RomanBazylev/youtube-salesforce-automation/actions/runs/48688473407",
+              "run_number": 236
+            },
             {
               "id": 48427873370,
               "status": "completed",
@@ -596,22 +605,13 @@
               "updated_at": "2026-12-06T16:54:18Z",
               "html_url": "https://github.com/RomanBazylev/youtube-salesforce-automation/actions/runs/47675677687",
               "run_number": 232
-            },
-            {
-              "id": 47544554473,
-              "status": "completed",
-              "conclusion": "failure",
-              "created_at": "2026-12-05T16:52:45Z",
-              "updated_at": "2026-12-05T16:54:13Z",
-              "html_url": "https://github.com/RomanBazylev/youtube-salesforce-automation/actions/runs/47544554473",
-              "run_number": 231
             }
           ]
         }
       },
       "video_stats": {
         "total": 200,
-        "last_30d": 6,
+        "last_30d": 4,
         "avg_views": 0,
         "avg_likes": 0,
         "avg_comments": 0,
@@ -800,16 +800,25 @@
           "name": "Generate Video",
           "schedule": "every 3h",
           "latest": {
-            "id": 48512327750,
+            "id": 48720782438,
             "status": "completed",
             "conclusion": "success",
-            "created_at": "2026-12-10T09:13:28Z",
-            "updated_at": "2026-12-10T09:16:18Z",
-            "html_url": "https://github.com/RomanBazylev/youtube-ironman-automation/actions/runs/48512327750",
-            "run_number": 1586
+            "created_at": "2026-12-11T05:27:18Z",
+            "updated_at": "2026-12-11T05:29:27Z",
+            "html_url": "https://github.com/RomanBazylev/youtube-ironman-automation/actions/runs/48720782438",
+            "run_number": 1587
           },
           "failure_streak": 0,
           "recent_runs": [
+            {
+              "id": 48720782438,
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-11T05:27:18Z",
+              "updated_at": "2026-12-11T05:29:27Z",
+              "html_url": "https://github.com/RomanBazylev/youtube-ironman-automation/actions/runs/48720782438",
+              "run_number": 1587
+            },
             {
               "id": 48512327750,
               "status": "completed",
@@ -845,15 +854,6 @@
               "updated_at": "2026-12-08T17:50:47Z",
               "html_url": "https://github.com/RomanBazylev/youtube-ironman-automation/actions/runs/48122632360",
               "run_number": 1583
-            },
-            {
-              "id": 47983267368,
-              "status": "completed",
-              "conclusion": "failure",
-              "created_at": "2026-12-08T04:01:11Z",
-              "updated_at": "2026-12-08T04:01:57Z",
-              "html_url": "https://github.com/RomanBazylev/youtube-ironman-automation/actions/runs/47983267368",
-              "run_number": 1582
             }
           ]
         },
@@ -921,25 +921,25 @@
       },
       "video_stats": {
         "total": 200,
-        "last_30d": 84,
-        "avg_views": 83,
+        "last_30d": 83,
+        "avg_views": 84,
         "avg_likes": 1,
         "avg_comments": 0,
         "best_video": {
           "title": "Strong men do this when no one is watching.",
           "video_id": "o-gT2o4FFXo",
-          "views": 1004
+          "views": 1006
         },
         "last_upload": {
-          "title": "Your morning routine is either building you or breaking you.",
-          "video_id": "J96cqaTExR0",
-          "uploaded_at": "2026-12-10T09:15:46.913782+00:00"
+          "title": "Why average men stay average forever.",
+          "video_id": "0NLuA4RAoR4",
+          "uploaded_at": "2026-12-11T05:28:57.927461+00:00"
         },
         "last_short": null,
         "last_long": {
-          "title": "Your morning routine is either building you or breaking you.",
-          "video_id": "J96cqaTExR0",
-          "uploaded_at": "2026-12-10T09:15:46.913782+00:00"
+          "title": "Why average men stay average forever.",
+          "video_id": "0NLuA4RAoR4",
+          "uploaded_at": "2026-12-11T05:28:57.927461+00:00"
         }
       }
     },
@@ -955,16 +955,25 @@
           "name": "Generate Fishing Short",
           "schedule": "every 4h",
           "latest": {
-            "id": 48537226230,
+            "id": 48715982071,
             "status": "completed",
             "conclusion": "failure",
-            "created_at": "2026-12-10T11:37:17Z",
-            "updated_at": "2026-12-10T11:38:27Z",
-            "html_url": "https://github.com/RomanBazylev/youtube-fishing-automation/actions/runs/48537226230",
-            "run_number": 1417
+            "created_at": "2026-12-11T04:48:31Z",
+            "updated_at": "2026-12-11T04:49:24Z",
+            "html_url": "https://github.com/RomanBazylev/youtube-fishing-automation/actions/runs/48715982071",
+            "run_number": 1418
           },
           "failure_streak": 5,
           "recent_runs": [
+            {
+              "id": 48715982071,
+              "status": "completed",
+              "conclusion": "failure",
+              "created_at": "2026-12-11T04:48:31Z",
+              "updated_at": "2026-12-11T04:49:24Z",
+              "html_url": "https://github.com/RomanBazylev/youtube-fishing-automation/actions/runs/48715982071",
+              "run_number": 1418
+            },
             {
               "id": 48537226230,
               "status": "completed",
@@ -1000,22 +1009,13 @@
               "updated_at": "2026-12-08T20:06:27Z",
               "html_url": "https://github.com/RomanBazylev/youtube-fishing-automation/actions/runs/48146524626",
               "run_number": 1414
-            },
-            {
-              "id": 47988317227,
-              "status": "completed",
-              "conclusion": "failure",
-              "created_at": "2026-12-08T04:40:11Z",
-              "updated_at": "2026-12-08T04:41:04Z",
-              "html_url": "https://github.com/RomanBazylev/youtube-fishing-automation/actions/runs/47988317227",
-              "run_number": 1413
             }
           ]
         }
       },
       "video_stats": {
         "total": 200,
-        "last_30d": 8,
+        "last_30d": 6,
         "avg_views": 0,
         "avg_likes": 0,
         "avg_comments": 0,
@@ -1045,16 +1045,25 @@
           "name": "Daily-Shorts",
           "schedule": "2x daily (00:00 + 14:00 UTC)",
           "latest": {
-            "id": 48555902059,
+            "id": 48731440508,
             "status": "completed",
             "conclusion": "success",
-            "created_at": "2026-12-10T13:24:23Z",
-            "updated_at": "2026-12-10T13:34:03Z",
-            "html_url": "https://github.com/RomanBazylev/hard4fun/actions/runs/48555902059",
-            "run_number": 535
+            "created_at": "2026-12-11T06:50:18Z",
+            "updated_at": "2026-12-11T06:58:59Z",
+            "html_url": "https://github.com/RomanBazylev/hard4fun/actions/runs/48731440508",
+            "run_number": 536
           },
           "failure_streak": 0,
           "recent_runs": [
+            {
+              "id": 48731440508,
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-11T06:50:18Z",
+              "updated_at": "2026-12-11T06:58:59Z",
+              "html_url": "https://github.com/RomanBazylev/hard4fun/actions/runs/48731440508",
+              "run_number": 536
+            },
             {
               "id": 48555902059,
               "status": "completed",
@@ -1090,15 +1099,6 @@
               "updated_at": "2026-12-09T00:35:53Z",
               "html_url": "https://github.com/RomanBazylev/hard4fun/actions/runs/48195635121",
               "run_number": 532
-            },
-            {
-              "id": 48036023242,
-              "status": "completed",
-              "conclusion": "success",
-              "created_at": "2026-12-08T10:05:13Z",
-              "updated_at": "2026-12-08T10:17:50Z",
-              "html_url": "https://github.com/RomanBazylev/hard4fun/actions/runs/48036023242",
-              "run_number": 531
             }
           ]
         }
@@ -1115,15 +1115,15 @@
           "views": 2
         },
         "last_upload": {
-          "title": "The ocean just stopped. Like pause button stopped.",
-          "video_id": "vxElXR-wLec",
-          "uploaded_at": "2026-12-10T13:33:58.111012+00:00"
+          "title": "Stars rearranged themselves into a grid at 3am",
+          "video_id": "cLiRnywndG8",
+          "uploaded_at": "2026-12-11T06:58:52.924710+00:00"
         },
         "last_short": null,
         "last_long": {
-          "title": "The ocean just stopped. Like pause button stopped.",
-          "video_id": "vxElXR-wLec",
-          "uploaded_at": "2026-12-10T13:33:58.111012+00:00"
+          "title": "Stars rearranged themselves into a grid at 3am",
+          "video_id": "cLiRnywndG8",
+          "uploaded_at": "2026-12-11T06:58:52.924710+00:00"
         }
       }
     }
