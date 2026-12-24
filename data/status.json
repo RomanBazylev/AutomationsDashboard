@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-24T19:27:59.936311+00:00",
+  "updated_at": "2026-12-24T23:44:03.645358+00:00",
   "summary": {
-    "total_videos_30d": 386,
-    "total_views_estimate": 99400,
-    "success_rate": 28.6,
+    "total_videos_30d": 337,
+    "total_views_estimate": 98800,
+    "success_rate": 31.4,
     "total_runs_sampled": 70,
     "failed_channels": [
       "Omni Mystery",
@@ -16,7 +16,6 @@
     "warning_channels": [
       "Я в Польше",
       "Salesforce Tips",
-      "Smart Money",
       "Рыбалка"
     ]
   },
@@ -33,16 +32,25 @@
           "name": "Run Bot",
           "schedule": "every 4h",
           "latest": {
-            "id": 51612678141,
+            "id": 51665663377,
             "status": "completed",
             "conclusion": "success",
-            "created_at": "2026-12-24T15:15:27Z",
-            "updated_at": "2026-12-24T15:21:03Z",
-            "html_url": "https://github.com/RomanBazylev/Omni-Mystery-Machine/actions/runs/51612678141",
-            "run_number": 1395
+            "created_at": "2026-12-24T20:56:55Z",
+            "updated_at": "2026-12-24T21:05:23Z",
+            "html_url": "https://github.com/RomanBazylev/Omni-Mystery-Machine/actions/runs/51665663377",
+            "run_number": 1396
           },
           "failure_streak": 0,
           "recent_runs": [
+            {
+              "id": 51665663377,
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-24T20:56:55Z",
+              "updated_at": "2026-12-24T21:05:23Z",
+              "html_url": "https://github.com/RomanBazylev/Omni-Mystery-Machine/actions/runs/51665663377",
+              "run_number": 1396
+            },
             {
               "id": 51612678141,
               "status": "completed",
@@ -78,15 +86,6 @@
               "updated_at": "2026-12-23T15:23:09Z",
               "html_url": "https://github.com/RomanBazylev/Omni-Mystery-Machine/actions/runs/51367590626",
               "run_number": 1392
-            },
-            {
-              "id": 51243845689,
-              "status": "completed",
-              "conclusion": "failure",
-              "created_at": "2026-12-23T04:06:47Z",
-              "updated_at": "2026-12-23T04:07:47Z",
-              "html_url": "https://github.com/RomanBazylev/Omni-Mystery-Machine/actions/runs/51243845689",
-              "run_number": 1391
             }
           ]
         },
@@ -154,8 +153,8 @@
       },
       "video_stats": {
         "total": 200,
-        "last_30d": 53,
-        "avg_views": 401,
+        "last_30d": 54,
+        "avg_views": 406,
         "avg_likes": 10,
         "avg_comments": 0,
         "best_video": {
@@ -165,13 +164,13 @@
         },
         "last_upload": {
           "title": "🕳️ The Emptiest Place in Space Is Terrifying #Shorts",
-          "video_id": "OjMW_6kjbyQ",
-          "uploaded_at": "2026-12-24T15:20:57.369497+00:00"
+          "video_id": "HIW7V1NBcpA",
+          "uploaded_at": "2026-12-24T21:05:16.802113+00:00"
         },
         "last_short": {
           "title": "🕳️ The Emptiest Place in Space Is Terrifying #Shorts",
-          "video_id": "OjMW_6kjbyQ",
-          "uploaded_at": "2026-12-24T15:20:57.369497+00:00"
+          "video_id": "HIW7V1NBcpA",
+          "uploaded_at": "2026-12-24T21:05:16.802113+00:00"
         },
         "last_long": null
       }
@@ -182,22 +181,31 @@
       "emoji": "📖",
       "repo": "youtube-reddit-stories",
       "repo_url": "https://github.com/RomanBazylev/youtube-reddit-stories",
-      "youtube_url": "https://www.youtube.com/@told_in_secret",
+      "youtube_url": "",
       "workflows": {
         "generate_story_short.yml": {
           "name": "Generate Story Short",
           "schedule": "every 4h",
           "latest": {
-            "id": 51614795796,
+            "id": 51666606157,
             "status": "completed",
             "conclusion": "success",
-            "created_at": "2026-12-24T15:27:54Z",
-            "updated_at": "2026-12-24T15:35:32Z",
-            "html_url": "https://github.com/RomanBazylev/youtube-reddit-stories/actions/runs/51614795796",
-            "run_number": 1389
+            "created_at": "2026-12-24T21:03:38Z",
+            "updated_at": "2026-12-24T21:11:49Z",
+            "html_url": "https://github.com/RomanBazylev/youtube-reddit-stories/actions/runs/51666606157",
+            "run_number": 1390
           },
           "failure_streak": 0,
           "recent_runs": [
+            {
+              "id": 51666606157,
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-24T21:03:38Z",
+              "updated_at": "2026-12-24T21:11:49Z",
+              "html_url": "https://github.com/RomanBazylev/youtube-reddit-stories/actions/runs/51666606157",
+              "run_number": 1390
+            },
             {
               "id": 51614795796,
               "status": "completed",
@@ -233,15 +241,6 @@
               "updated_at": "2026-12-23T18:47:46Z",
               "html_url": "https://github.com/RomanBazylev/youtube-reddit-stories/actions/runs/51410174556",
               "run_number": 1386
-            },
-            {
-              "id": 51318013188,
-              "status": "completed",
-              "conclusion": "failure",
-              "created_at": "2026-12-23T11:12:41Z",
-              "updated_at": "2026-12-23T11:15:59Z",
-              "html_url": "https://github.com/RomanBazylev/youtube-reddit-stories/actions/runs/51318013188",
-              "run_number": 1385
             }
           ]
         },
@@ -308,22 +307,14 @@
         }
       },
       "video_stats": {
-        "total": 200,
-        "last_30d": 49,
+        "total": 0,
+        "last_30d": 0,
         "avg_views": 0,
         "avg_likes": 0,
         "avg_comments": 0,
         "best_video": null,
-        "last_upload": {
-          "title": "My Landlord Tried to Evict Me for His Own Cat 🐱 #shorts",
-          "video_id": "8pthXHN1rHM",
-          "uploaded_at": "2026-12-24T15:35:28.583593+00:00"
-        },
-        "last_short": {
-          "title": "My Landlord Tried to Evict Me for His Own Cat 🐱 #shorts",
-          "video_id": "8pthXHN1rHM",
-          "uploaded_at": "2026-12-24T15:35:28.583593+00:00"
-        },
+        "last_upload": null,
+        "last_short": null,
         "last_long": null
       }
     },
@@ -339,16 +330,25 @@
           "name": "Generate Poland Short",
           "schedule": "every 4h",
           "latest": {
-            "id": 51612397091,
+            "id": 51665600585,
             "status": "completed",
             "conclusion": "failure",
-            "created_at": "2026-12-24T15:13:51Z",
-            "updated_at": "2026-12-24T15:15:48Z",
-            "html_url": "https://github.com/RomanBazylev/youtube-poland-automation/actions/runs/51612397091",
-            "run_number": 1435
+            "created_at": "2026-12-24T20:56:26Z",
+            "updated_at": "2026-12-24T20:58:12Z",
+            "html_url": "https://github.com/RomanBazylev/youtube-poland-automation/actions/runs/51665600585",
+            "run_number": 1436
           },
           "failure_streak": 5,
           "recent_runs": [
+            {
+              "id": 51665600585,
+              "status": "completed",
+              "conclusion": "failure",
+              "created_at": "2026-12-24T20:56:26Z",
+              "updated_at": "2026-12-24T20:58:12Z",
+              "html_url": "https://github.com/RomanBazylev/youtube-poland-automation/actions/runs/51665600585",
+              "run_number": 1436
+            },
             {
               "id": 51612397091,
               "status": "completed",
@@ -384,15 +384,6 @@
               "updated_at": "2026-12-23T18:25:39Z",
               "html_url": "https://github.com/RomanBazylev/youtube-poland-automation/actions/runs/51405929104",
               "run_number": 1432
-            },
-            {
-              "id": 51318066558,
-              "status": "completed",
-              "conclusion": "failure",
-              "created_at": "2026-12-23T11:12:57Z",
-              "updated_at": "2026-12-23T11:14:41Z",
-              "html_url": "https://github.com/RomanBazylev/youtube-poland-automation/actions/runs/51318066558",
-              "run_number": 1431
             }
           ]
         },
@@ -400,16 +391,25 @@
           "name": "Generate Poland Long",
           "schedule": "2x daily",
           "latest": {
-            "id": 51605158156,
+            "id": 51665915111,
             "status": "completed",
             "conclusion": "failure",
-            "created_at": "2026-12-24T14:30:47Z",
-            "updated_at": "2026-12-24T14:32:08Z",
-            "html_url": "https://github.com/RomanBazylev/youtube-poland-automation/actions/runs/51605158156",
-            "run_number": 563
+            "created_at": "2026-12-24T20:58:51Z",
+            "updated_at": "2026-12-24T21:00:09Z",
+            "html_url": "https://github.com/RomanBazylev/youtube-poland-automation/actions/runs/51665915111",
+            "run_number": 564
           },
           "failure_streak": 5,
           "recent_runs": [
+            {
+              "id": 51665915111,
+              "status": "completed",
+              "conclusion": "failure",
+              "created_at": "2026-12-24T20:58:51Z",
+              "updated_at": "2026-12-24T21:00:09Z",
+              "html_url": "https://github.com/RomanBazylev/youtube-poland-automation/actions/runs/51665915111",
+              "run_number": 564
+            },
             {
               "id": 51605158156,
               "status": "completed",
@@ -445,15 +445,6 @@
               "updated_at": "2026-12-22T21:30:48Z",
               "html_url": "https://github.com/RomanBazylev/youtube-poland-automation/actions/runs/51171270592",
               "run_number": 560
-            },
-            {
-              "id": 51085583943,
-              "status": "completed",
-              "conclusion": "failure",
-              "created_at": "2026-12-22T14:42:37Z",
-              "updated_at": "2026-12-22T14:43:46Z",
-              "html_url": "https://github.com/RomanBazylev/youtube-poland-automation/actions/runs/51085583943",
-              "run_number": 559
             }
           ]
         }
@@ -635,7 +626,7 @@
       "emoji": "💰",
       "repo": "youtube-smart-money-tips",
       "repo_url": "https://github.com/RomanBazylev/youtube-smart-money-tips",
-      "youtube_url": "https://www.youtube.com/@BestSmartMoneyTips",
+      "youtube_url": "",
       "workflows": {
         "generate_money_short.yml": {
           "name": "Generate Money Short",
@@ -761,31 +752,15 @@
         }
       },
       "video_stats": {
-        "total": 200,
+        "total": 0,
         "last_30d": 0,
-        "avg_views": 8,
+        "avg_views": 0,
         "avg_likes": 0,
         "avg_comments": 0,
-        "best_video": {
-          "title": "💸 $1M in Real Estate #shorts #money",
-          "video_id": "kbs-MxA5Ssw",
-          "views": 243
-        },
-        "last_upload": {
-          "title": "Debt Payoff Secrets 🚀 #shorts #money",
-          "video_id": "QqKm8uV6_ws",
-          "uploaded_at": "2026-08-17T07:01:59.655723+00:00"
-        },
-        "last_short": {
-          "title": "Debt Payoff Secrets 🚀 #shorts #money",
-          "video_id": "QqKm8uV6_ws",
-          "uploaded_at": "2026-08-17T07:01:59.655723+00:00"
-        },
-        "last_long": {
-          "title": "Dividend Investing 📈",
-          "video_id": "FJyrtlro678",
-          "uploaded_at": "2026-08-15T09:27:37.713114+00:00"
-        }
+        "best_video": null,
+        "last_upload": null,
+        "last_short": null,
+        "last_long": null
       }
     },
     {
@@ -921,7 +896,7 @@
       },
       "video_stats": {
         "total": 200,
-        "last_30d": 84,
+        "last_30d": 83,
         "avg_views": 88,
         "avg_likes": 1,
         "avg_comments": 0,
@@ -1045,16 +1020,25 @@
           "name": "Daily-Shorts",
           "schedule": "2x daily (00:00 + 14:00 UTC)",
           "latest": {
-            "id": 51515357385,
+            "id": 51654909517,
             "status": "completed",
             "conclusion": "success",
-            "created_at": "2026-12-24T05:10:44Z",
-            "updated_at": "2026-12-24T05:19:26Z",
-            "html_url": "https://github.com/RomanBazylev/hard4fun/actions/runs/51515357385",
-            "run_number": 563
+            "created_at": "2026-12-24T19:41:53Z",
+            "updated_at": "2026-12-24T19:53:50Z",
+            "html_url": "https://github.com/RomanBazylev/hard4fun/actions/runs/51654909517",
+            "run_number": 564
           },
           "failure_streak": 0,
           "recent_runs": [
+            {
+              "id": 51654909517,
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-24T19:41:53Z",
+              "updated_at": "2026-12-24T19:53:50Z",
+              "html_url": "https://github.com/RomanBazylev/hard4fun/actions/runs/51654909517",
+              "run_number": 564
+            },
             {
               "id": 51515357385,
               "status": "completed",
@@ -1090,15 +1074,6 @@
               "updated_at": "2026-12-22T20:10:41Z",
               "html_url": "https://github.com/RomanBazylev/hard4fun/actions/runs/51156702818",
               "run_number": 560
-            },
-            {
-              "id": 50984410327,
-              "status": "completed",
-              "conclusion": "success",
-              "created_at": "2026-12-22T05:49:15Z",
-              "updated_at": "2026-12-22T05:58:02Z",
-              "html_url": "https://github.com/RomanBazylev/hard4fun/actions/runs/50984410327",
-              "run_number": 559
             }
           ]
         }
@@ -1115,15 +1090,15 @@
           "views": 2
         },
         "last_upload": {
-          "title": "Car going forward but wheels spinning backwards",
-          "video_id": "pPp3or_EL0g",
-          "uploaded_at": "2026-12-24T05:19:21.129884+00:00"
+          "title": "Rain going up but only in this one specific spot",
+          "video_id": "V1hG_OU1K1c",
+          "uploaded_at": "2026-12-24T19:53:44.840474+00:00"
         },
         "last_short": null,
         "last_long": {
-          "title": "Car going forward but wheels spinning backwards",
-          "video_id": "pPp3or_EL0g",
-          "uploaded_at": "2026-12-24T05:19:21.129884+00:00"
+          "title": "Rain going up but only in this one specific spot",
+          "video_id": "V1hG_OU1K1c",
+          "uploaded_at": "2026-12-24T19:53:44.840474+00:00"
         }
       }
     }
