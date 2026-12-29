@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-29T02:34:34.559914+00:00",
+  "updated_at": "2026-12-29T10:04:15.387104+00:00",
   "summary": {
     "total_videos_30d": 393,
     "total_views_estimate": 107800,
-    "success_rate": 25.7,
+    "success_rate": 27.1,
     "total_runs_sampled": 70,
     "failed_channels": [
       "Omni Mystery",
@@ -15,7 +15,6 @@
     ],
     "warning_channels": [
       "Omni Mystery",
-      "Reddit Stories",
       "Я в Польше",
       "Salesforce Tips",
       "Smart Money",
@@ -190,16 +189,25 @@
           "name": "Generate Story Short",
           "schedule": "every 4h",
           "latest": {
-            "id": 52360223598,
+            "id": 52435792478,
             "status": "completed",
-            "conclusion": "failure",
-            "created_at": "2026-12-28T18:39:43Z",
-            "updated_at": "2026-12-28T18:42:08Z",
-            "html_url": "https://github.com/RomanBazylev/youtube-reddit-stories/actions/runs/52360223598",
-            "run_number": 1402
+            "conclusion": "success",
+            "created_at": "2026-12-29T02:47:26Z",
+            "updated_at": "2026-12-29T02:55:28Z",
+            "html_url": "https://github.com/RomanBazylev/youtube-reddit-stories/actions/runs/52435792478",
+            "run_number": 1403
           },
-          "failure_streak": 2,
+          "failure_streak": 0,
           "recent_runs": [
+            {
+              "id": 52435792478,
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-29T02:47:26Z",
+              "updated_at": "2026-12-29T02:55:28Z",
+              "html_url": "https://github.com/RomanBazylev/youtube-reddit-stories/actions/runs/52435792478",
+              "run_number": 1403
+            },
             {
               "id": 52360223598,
               "status": "completed",
@@ -235,15 +243,6 @@
               "updated_at": "2026-12-27T15:17:02Z",
               "html_url": "https://github.com/RomanBazylev/youtube-reddit-stories/actions/runs/52127523446",
               "run_number": 1399
-            },
-            {
-              "id": 52058067113,
-              "status": "completed",
-              "conclusion": "failure",
-              "created_at": "2026-12-27T04:40:39Z",
-              "updated_at": "2026-12-27T04:43:47Z",
-              "html_url": "https://github.com/RomanBazylev/youtube-reddit-stories/actions/runs/52058067113",
-              "run_number": 1398
             }
           ]
         },
@@ -317,14 +316,14 @@
         "avg_comments": 0,
         "best_video": null,
         "last_upload": {
-          "title": "My Barber's 20-Year Secret Made the Whole Shop Cry ✂️ #shorts",
-          "video_id": "vM8-JTdAe8E",
-          "uploaded_at": "2026-12-27T20:36:20.346916+00:00"
+          "title": "The Hospital Said I Had 6 Months. They Were Wrong 🏥 #shorts",
+          "video_id": "MollbmUh6ns",
+          "uploaded_at": "2026-12-29T02:55:23.088959+00:00"
         },
         "last_short": {
-          "title": "My Barber's 20-Year Secret Made the Whole Shop Cry ✂️ #shorts",
-          "video_id": "vM8-JTdAe8E",
-          "uploaded_at": "2026-12-27T20:36:20.346916+00:00"
+          "title": "The Hospital Said I Had 6 Months. They Were Wrong 🏥 #shorts",
+          "video_id": "MollbmUh6ns",
+          "uploaded_at": "2026-12-29T02:55:23.088959+00:00"
         },
         "last_long": null
       }
@@ -802,16 +801,25 @@
           "name": "Generate Video",
           "schedule": "every 3h",
           "latest": {
-            "id": 52395219331,
+            "id": 52463060533,
             "status": "completed",
             "conclusion": "success",
-            "created_at": "2026-12-28T22:04:09Z",
-            "updated_at": "2026-12-28T22:06:47Z",
-            "html_url": "https://github.com/RomanBazylev/youtube-ironman-automation/actions/runs/52395219331",
-            "run_number": 1637
+            "created_at": "2026-12-29T06:17:05Z",
+            "updated_at": "2026-12-29T06:19:54Z",
+            "html_url": "https://github.com/RomanBazylev/youtube-ironman-automation/actions/runs/52463060533",
+            "run_number": 1638
           },
           "failure_streak": 0,
           "recent_runs": [
+            {
+              "id": 52463060533,
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-29T06:17:05Z",
+              "updated_at": "2026-12-29T06:19:54Z",
+              "html_url": "https://github.com/RomanBazylev/youtube-ironman-automation/actions/runs/52463060533",
+              "run_number": 1638
+            },
             {
               "id": 52395219331,
               "status": "completed",
@@ -847,15 +855,6 @@
               "updated_at": "2026-12-27T19:29:49Z",
               "html_url": "https://github.com/RomanBazylev/youtube-ironman-automation/actions/runs/52159699697",
               "run_number": 1634
-            },
-            {
-              "id": 52110782771,
-              "status": "completed",
-              "conclusion": "success",
-              "created_at": "2026-12-27T12:47:29Z",
-              "updated_at": "2026-12-27T12:50:39Z",
-              "html_url": "https://github.com/RomanBazylev/youtube-ironman-automation/actions/runs/52110782771",
-              "run_number": 1633
             }
           ]
         },
@@ -933,15 +932,15 @@
           "views": 1037
         },
         "last_upload": {
-          "title": "Your bank account reflects your discipline.",
-          "video_id": "b0tDe73oX5Q",
-          "uploaded_at": "2026-12-28T22:06:16.799540+00:00"
+          "title": "The truth about discipline nobody wants to hear.",
+          "video_id": "sDXdKDUM0NM",
+          "uploaded_at": "2026-12-29T06:19:25.614800+00:00"
         },
         "last_short": null,
         "last_long": {
-          "title": "Your bank account reflects your discipline.",
-          "video_id": "b0tDe73oX5Q",
-          "uploaded_at": "2026-12-28T22:06:16.799540+00:00"
+          "title": "The truth about discipline nobody wants to hear.",
+          "video_id": "sDXdKDUM0NM",
+          "uploaded_at": "2026-12-29T06:19:25.614800+00:00"
         }
       }
     },
@@ -1047,16 +1046,25 @@
           "name": "Daily-Shorts",
           "schedule": "2x daily (00:00 + 14:00 UTC)",
           "latest": {
-            "id": 52409205437,
+            "id": 52462443780,
             "status": "completed",
             "conclusion": "success",
-            "created_at": "2026-12-28T23:33:04Z",
-            "updated_at": "2026-12-28T23:43:19Z",
-            "html_url": "https://github.com/RomanBazylev/hard4fun/actions/runs/52409205437",
-            "run_number": 572
+            "created_at": "2026-12-29T06:12:33Z",
+            "updated_at": "2026-12-29T06:19:58Z",
+            "html_url": "https://github.com/RomanBazylev/hard4fun/actions/runs/52462443780",
+            "run_number": 573
           },
           "failure_streak": 0,
           "recent_runs": [
+            {
+              "id": 52462443780,
+              "status": "completed",
+              "conclusion": "success",
+              "created_at": "2026-12-29T06:12:33Z",
+              "updated_at": "2026-12-29T06:19:58Z",
+              "html_url": "https://github.com/RomanBazylev/hard4fun/actions/runs/52462443780",
+              "run_number": 573
+            },
             {
               "id": 52409205437,
               "status": "completed",
@@ -1092,15 +1100,6 @@
               "updated_at": "2026-12-27T04:52:54Z",
               "html_url": "https://github.com/RomanBazylev/hard4fun/actions/runs/52058173988",
               "run_number": 569
-            },
-            {
-              "id": 51990071924,
-              "status": "completed",
-              "conclusion": "success",
-              "created_at": "2026-12-26T18:29:49Z",
-              "updated_at": "2026-12-26T18:41:49Z",
-              "html_url": "https://github.com/RomanBazylev/hard4fun/actions/runs/51990071924",
-              "run_number": 568
             }
           ]
         }
@@ -1117,15 +1116,15 @@
           "views": 3
         },
         "last_upload": {
-          "title": "Mirror shows you from 5 seconds in the future",
-          "video_id": "Wm_ZOsuvpI0",
-          "uploaded_at": "2026-12-28T23:43:13.237168+00:00"
+          "title": "My GPS voice started giving life advice",
+          "video_id": "K4agtnBCGpY",
+          "uploaded_at": "2026-12-29T06:19:52.459599+00:00"
         },
         "last_short": null,
         "last_long": {
-          "title": "Mirror shows you from 5 seconds in the future",
-          "video_id": "Wm_ZOsuvpI0",
-          "uploaded_at": "2026-12-28T23:43:13.237168+00:00"
+          "title": "My GPS voice started giving life advice",
+          "video_id": "K4agtnBCGpY",
+          "uploaded_at": "2026-12-29T06:19:52.459599+00:00"
         }
       }
     }
